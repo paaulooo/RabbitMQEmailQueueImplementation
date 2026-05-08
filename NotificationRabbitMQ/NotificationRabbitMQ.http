@@ -1,0 +1,14 @@
+@NotificationRabbitMQ_HostAddress = https://localhost:7202
+
+POST {{NotificationRabbitMQ_HostAddress}}/notifications
+Content-Type: application/json
+
+{
+  "userId": "user-123",
+  "channel": "email",
+  "subject": "Welcome!",
+  "message": "Hello, this is a test notification.",
+  "createdAt": "2026-01-01T00:00:00Z"
+}
+
+###
